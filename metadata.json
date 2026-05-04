@@ -1,0 +1,9 @@
+{
+  "name": "MacMirror",
+  "description": "Stream your Mac's screen to your iPad in real-time using high-performance WebRTC.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
